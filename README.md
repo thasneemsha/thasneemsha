@@ -4,7 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=900&color=00C2FF&center=true&vCenter=true&width=620&lines=Backend+%26+API+Engineer;Data+Analytics+%26+Simulation+Systems;UX-Aware+Full-Stack+Developer;Building+software+that+feels+intentional." />
 <br/>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/thasneem-mohamed24) 
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thasneem-mohamed24) 
     [![GitHub](https://img.shields.io/badge/GitHub-thasneemsha-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thasneemsha)
    [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Thasneemsha24@email.com)
  
