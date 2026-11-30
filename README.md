@@ -96,7 +96,8 @@ shipped:    FitPulse • GameMesh • TipSplit
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-**[🌐 View Live Demo](https://portfolio-wine-zeta-q7lc6742iv.vercel.app)**
+**[Live Demo](https://fitpulse-six-nu.vercel.app)**
+**[Source Code](https://github.com/thasneemsha/fitpulse)**
  
 </div>
 
@@ -122,6 +123,7 @@ shipped:    FitPulse • GameMesh • TipSplit
 > Server-side API orchestration engine built in native Node.js (no frameworks) that merges live Twitch data with RAWG game intelligence. Implemented OAuth 2.0 Client Credentials with server-side token caching, strict sequential dependency flows so enrichment only runs after primary calls resolve, and graceful fallbacks for timeouts and empty states.
  
 **Skills demonstrated:** REST orchestration · OAuth 2.0 · token caching · race-condition prevention · rate-limit handling · Node.js server architecture
+**[Source Code](https://github.com/thasneemsha/API-GameScope)**
  
 <br/>
 <div align="left">
@@ -140,6 +142,7 @@ shipped:    FitPulse • GameMesh • TipSplit
 > Native Android utility for real-time bill splitting, built with Jetpack Compose and Material 3. Architected unidirectional data flow via a single `TipUiState` + StateFlow for atomic updates, optimized rendering with a keyed LazyColumn, and enforced business logic in the ViewModel with regex currency filtering and divide-by-zero protection.
  
 **Skills demonstrated:** Jetpack Compose · unidirectional data flow · StateFlow · recomposition optimization · input validation
+ **[Source Code](https://github.com/thasneemsha/TipSplit)**
  
 <br/>
 
