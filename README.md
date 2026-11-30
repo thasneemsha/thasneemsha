@@ -74,7 +74,7 @@ shipped:    FitPulse • GameMesh • TipSplit
     <img src="https://img.shields.io/badge/🌐_Live_Portfolio-00C2FF?style=for-the-badge&logoColor=black" alt="Live Portfolio" />
   </a>
   &nbsp;&nbsp;
-  <a href="[https://github.com/thsneemsha/portfolio](https://github.com/thasneemsha/portfolio)">
+  <a href="https://github.com/thasneemsha/portfolio">
     <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" />
   </a>
 
