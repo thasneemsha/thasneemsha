@@ -1,12 +1,12 @@
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,30:6C63FF,60:00C2FF,100:00D084&height=220&section=header&text=Thasneem%20Mohamed&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Queens%20College%20CUNY%20%7&descAlignY=58&descSize=16&descColor=aaaaaa" />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=900&color=00C2FF&center=true&vCenter=true&width=620&lines=Backend+%26+API+Engineer;Data+Analytics+%26+Simulation+Systems;UX-Aware+Full-Stack+Developer;Building+software+that+feels+intentional." />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,30:6C63FF,60:00C2FF,100:00D084&height=220&section=header&text=Thasneem%20Mohamed&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Queens%20College%20CUNY&descAlignY=58&descSize=16&descColor=aaaaaa" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=900&color=00C2FF&center=true&vCenter=true&width=620&lines=Backend+%26+API+Engineer;Full-Stack+Developer;Cloud+%26+Data+Systems;Building+software+that+feels+intentional." />
 <br/>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thasneem-mohamed24) 
-    [![GitHub](https://img.shields.io/badge/GitHub-thasneemsha-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thasneemsha)
-   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Thasneemsha24@email.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thsneem-mohamed24) 
+    [![GitHub](https://img.shields.io/badge/GitHub-thsneemsha-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thsneemsha)
+   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Thasneem24.work@gmail.com)
  
  </div>
 
@@ -16,10 +16,11 @@
 
 ```yaml
 name:       Thasneem Mohamed
-school:     Queens College, CUNY  (Senior, Computer Science)
-focus:      Backend Engineering • API Architecture • Data Engineering
-seeking:    Backend SWE Roles • Data Engineering • Full-Stack Positions
+school:     Queens College, CUNY  (B.S. Computer Science, Dec 2026)
+focus:      Backend Engineering • Full-Stack Development • Cloud & APIs
+seeking:    Software Engineering Roles • Backend • Full-Stack
 identity:   First-generation Indian American developer
+shipped:    FitPulse • GameMesh • TipSplit
 
 ```
 
@@ -42,122 +43,113 @@ identity:   First-generation Indian American developer
 
 **Frameworks & Tools**
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=for-the-badge&logo=webflow&logoColor=white)
 
 </div>
 
 ---
 
-##  Featured Projects
+## My Portfolio
+
+<div align="center">
+  
+  <p><em>Software Engineering Projects & Live Demos</em></p>
+
+  <!-- Clickable Image -->
+  <a href="https://portfolio-wine-zeta-q7lc6742iv.vercel.app">
+    <!-- REPLACE THE LINK BELOW WITH YOUR IMAGE LINK -->
+    <img width="898" height="637" alt="Screenshot 2026-11-27 184259" src="https://github.com/user-attachments/assets/8a9e3638-6994-415e-a712-2f5aae0e0378" />
+  </a>
+
+  <br/><br/>
+
+  <!-- Buttons -->
+  <a href="https://portfolio-wine-zeta-q7lc6742iv.vercel.app">
+    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-00C2FF?style=for-the-badge&logoColor=black" alt="Live Portfolio" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/thsneemsha">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" />
+  </a>
+
+</div>
+
+<br/>
+
+---
+
+## Featured Projects
 <br/>
 <div align="left">
  
-###  &nbsp; API Mashup Engine
+### &nbsp; FitPulse
+#### *AI-Powered Full-Stack Fitness Platform*
+ 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+**[🌐 View Live Demo](https://portfolio-wine-zeta-q7lc6742iv.vercel.app)**
+ 
+</div>
+
+> Three-tier fitness platform (React/Vercel + FastAPI/Render + Neon PostgreSQL) with secure JWT auth and bcrypt hashing. Engineered a dynamic JSONB workout schema via SQLAlchemy and Pydantic to ingest flexible metrics without migrations, and integrated the Google Gemini API to generate AI coaching insights from workout history. Led the Agile lifecycle in Jira and deployed a mirrored AWS EC2 environment.
+ 
+**Skills demonstrated:** three-tier architecture · JWT auth · JSONB schema design · LLM integration · cloud deployment · Agile leadership
+ 
+<br/>
+<div align="left">
+
+  ---
+ 
+### &nbsp; GameMesh
 #### *Multi-Source Gaming Intelligence System*
  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Twitch](https://img.shields.io/badge/Twitch_API-9146FF?style=flat-square&logo=twitch&logoColor=white)
-![YouTube](https://img.shields.io/badge/YouTube_API-FF0000?style=flat-square&logo=youtube&logoColor=white)
 ![RAWG](https://img.shields.io/badge/RAWG_API-00D084?style=flat-square)
+![OAuth](https://img.shields.io/badge/OAuth_2.0-6C63FF?style=flat-square&logo=auth0&logoColor=white)
  
 </div>
 
-> Synchronous API orchestration layer that merges live streaming data (Twitch), game metadata (RAWG), and video content (YouTube) into a unified backend pipeline. Handles async chaining, rate limiting, and normalized response formatting across three distinct third-party APIs.
+> Server-side API orchestration engine built in native Node.js (no frameworks) that merges live Twitch data with RAWG game intelligence. Implemented OAuth 2.0 Client Credentials with server-side token caching, strict sequential dependency flows so enrichment only runs after primary calls resolve, and graceful fallbacks for timeouts and empty states.
  
-**Skills demonstrated:**   REST API design  ·  Async pipeline management  ·  rate-limit handling  ·  data normalization  ·  Node.js server architecture
+**Skills demonstrated:** REST orchestration · OAuth 2.0 · token caching · race-condition prevention · rate-limit handling · Node.js server architecture
  
 <br/>
 <div align="left">
 
   ---
  
-###  &nbsp; Data Mining & Prediction Systems
-#### *Pattern Discovery + Glucose Forecasting*
+### &nbsp; TipSplit
+#### *Native Android Bill-Splitting App*
  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Statistics](https://img.shields.io/badge/Statistics-00D084?style=flat-square)
-![ML](https://img.shields.io/badge/Prediction_Models-9B5DE5?style=flat-square)
- 
-</div>
-
-> Two-part data engineering project: (1) an association rule mining system for discovering behavioral patterns in transactional datasets, and (2) a glucose prediction model using regression-based statistical modeling. Includes data preprocessing pipelines, feature engineering, and model evaluation metrics.
- 
-**Skills demonstrated:** data mining · Apriori algorithm · predictive modeling · feature engineering · statistical analysis · Python data pipelines
- 
-<br/>
-<div align="left">
-
-  ---
- 
-### &nbsp; QuranWeb
-#### *Accessible, Multilingual Quran Reading Platform*
- 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![UX](https://img.shields.io/badge/UX_Design-FFB703?style=flat-square)
-![Accessibility](https://img.shields.io/badge/Accessibility-6C63FF?style=flat-square)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Material3](https://img.shields.io/badge/Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white)
  
 </div>
 
-> Elderly-accessible Quran platform with multilingual support, audio recitation playback, and a reading-first UX. Built accessibility and internationalization as first-class architectural concerns — not retrofits. Designed around users with varying technical comfort levels and visual needs.
+> Native Android utility for real-time bill splitting, built with Jetpack Compose and Material 3. Architected unidirectional data flow via a single `TipUiState` + StateFlow for atomic updates, optimized rendering with a keyed LazyColumn, and enforced business logic in the ViewModel with regex currency filtering and divide-by-zero protection.
  
-**Skills demonstrated:** accessibility (a11y) · internationalization (i18n) · UX research · frontend architecture · audio integration
- 
-<br/>
-<div align="left">
-
-  ---
- 
-### &nbsp; Skincare Intelligence System
-#### *Lifestyle-Based Personalized Recommendation Engine*
- 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Recommendation AI](https://img.shields.io/badge/Recommendation_Engine-00C2FF?style=flat-square)
-![Privacy](https://img.shields.io/badge/Privacy_First-FFB703?style=flat-square)
- 
-</div>
-> Personalized recommendation engine that profiles users based on lifestyle inputs — diet, sleep patterns, environment, and skin type — and maps them to curated skincare suggestions. Built with a privacy-first architecture: no unnecessary data collection, and all recommendations are explainable by design.
- 
-**Skills demonstrated:** recommendation systems · user modeling · privacy-aware design · Python backend logic · input normalization
+**Skills demonstrated:** Jetpack Compose · unidirectional data flow · StateFlow · recomposition optimization · input validation
  
 <br/>
 
 ---
 
-<div align="center">
-
-###  GitHub Stats
+### Connect With Me
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=thasneemsha&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=00C2FF&currStreakLabel=00D084)
-
-</div>
-
----
-
-##  What I Bring to a Team
-
-| Area | Details |
-|------|---------|
-|  **API Development** | Multi-source integration, REST design, async pipelines (Node.js) |
-|  **Backend Systems** | Data flow architecture, MySQL schemas, server-side logic |
-|  **Data Engineering** | Mining, prediction models, statistical analysis (Python) |
-|  **UX Awareness** | I think about the person using the system, not just the system itself |
-|  **Privacy & Accessibility** | Builds with a11y and data ethics as design constraints from day one |
-|  **Simulation & Algorithms** | Queueing theory, Monte Carlo, probability systems (C++/Python) |
-
----
-
-###  Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/thasneem-mohamed24)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thsneem-mohamed24)
 
 </div>
 
@@ -166,3 +158,4 @@ identity:   First-generation Indian American developer
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB703,30:00D084,60:00C2FF,85:6C63FF,100:0D0D0D&height=120&section=footer" />
 
 </div>
+
